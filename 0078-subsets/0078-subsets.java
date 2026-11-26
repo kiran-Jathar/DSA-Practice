@@ -3,8 +3,10 @@ import java.util.*;
 
 class Solution {
 
-    private void solve(int[] nums, List<Integer> output, int index, List<List<Integer>> ans) {
+    private void solve(int[] nums, List<Integer> output,
+                       int index, List<List<Integer>> ans) {
 
+        // Base Case
         if (index >= nums.length) {
             ans.add(new ArrayList<>(output));
             return;
@@ -16,10 +18,9 @@ class Solution {
         // Include
         int element = nums[index];
 
-        List<Integer> newOutput = new ArrayList<>(output);
-        newOutput.add(element);
+        output.add(element);
 
-        solve(nums, newOutput, index + 1, ans);
+        solve(nums, output, index + 1, ans);
     }
 
     public List<List<Integer>> subsets(int[] nums) {
