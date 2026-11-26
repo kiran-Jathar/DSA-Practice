@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/kiran-Jathar/DSA-Practice/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/kiran-Jathar/DSA-Practice/tree/master/0035-search-insert-position) |
 | [0054-spiral-matrix](https://github.com/kiran-Jathar/DSA-Practice/tree/master/0054-spiral-matrix) |
+| [0078-subsets](https://github.com/kiran-Jathar/DSA-Practice/tree/master/0078-subsets) |
 | [0088-merge-sorted-array](https://github.com/kiran-Jathar/DSA-Practice/tree/master/0088-merge-sorted-array) |
 | [0128-longest-consecutive-sequence](https://github.com/kiran-Jathar/DSA-Practice/tree/master/0128-longest-consecutive-sequence) |
 | [0136-single-number](https://github.com/kiran-Jathar/DSA-Practice/tree/master/0136-single-number) |
@@ -184,6 +185,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0078-subsets](https://github.com/kiran-Jathar/DSA-Practice/tree/master/0078-subsets) |
 | [0136-single-number](https://github.com/kiran-Jathar/DSA-Practice/tree/master/0136-single-number) |
 | [0268-missing-number](https://github.com/kiran-Jathar/DSA-Practice/tree/master/0268-missing-number) |
 ## Pigeonhole Principle
@@ -324,4 +326,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0100-same-tree](https://github.com/kiran-Jathar/DSA-Practice/tree/master/0100-same-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/kiran-Jathar/DSA-Practice/tree/master/0104-maximum-depth-of-binary-tree) |
+## Backtracking
+|  |
+| ------- |
+| [0078-subsets](https://github.com/kiran-Jathar/DSA-Practice/tree/master/0078-subsets) |
 <!---LeetCode Topics End-->
