@@ -21,6 +21,8 @@ class Solution {
         output.add(element);
 
         solve(nums, output, index + 1, ans);
+
+
     }
 
     public List<List<Integer>> subsets(int[] nums) {
