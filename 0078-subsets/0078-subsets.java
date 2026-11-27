@@ -1,38 +1,38 @@
-
-import java.util.*;
-
 class Solution {
 
-    private void solve(int[] nums, List<Integer> output,
-                       int index, List<List<Integer>> ans) {
+    private void solve (int [] nums, List<Integer> output, int index, List<List<Integer>> ans){
 
-        // Base Case
-        if (index >= nums.length) {
+
+        // base 
+        if(index >= nums.length){
             ans.add(new ArrayList<>(output));
             return;
         }
 
-        // Exclude
-        solve(nums, new ArrayList<>(output), index + 1, ans);
+        // exlcude
 
-        // Include
+        solve(nums,output, index+1, ans);
+
+        // include 
         int element = nums[index];
 
         output.add(element);
 
-        solve(nums, output, index + 1, ans);
+        solve(nums, output,index+1, ans);
 
-
+        // back
+        output.remove(output.size()-1);
     }
 
-    public List<List<Integer>> subsets(int[] nums) {
 
-        List<List<Integer>> ans = new ArrayList<>();
+    public List<List<Integer>> subsets(int[] nums) {
+        /// fo final ans
+        List<List<Integer>> ans=new ArrayList<>();
+
+        // for every subset
         List<Integer> output = new ArrayList<>();
 
-        int index = 0;
-
-        solve(nums, output, index, ans);
+        solve(nums , output, 0, ans);
 
         return ans;
     }
