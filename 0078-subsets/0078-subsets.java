@@ -1,38 +1,35 @@
 class Solution {
-
-    private void solve (int [] nums, List<Integer> output, int index, List<List<Integer>> ans){
-
-        // base 
-        if(index >= nums.length){
-            ans.add(new ArrayList<>(output));
+    public static void solve(int index, int arr[],
+                            List<Integer>op, List<List<Integer>> ans){
+        
+        //base
+        if(index >=arr.length){
+            ans.add(new ArrayList(op));
             return;
         }
-
-        // exlcude
-
-        solve(nums,output, index+1, ans);
-
-        // include 
-        int element = nums[index];
-
-        output.add(element);
-
-        solve(nums, output,index+1, ans);
-
-        // back
-        output.remove(output.size()-1);
+            
+        // pick
+        op.add(arr[index]);
+        solve(index+1, arr, op, ans);
+        
+        // backtrack
+        op.remove(op.size()-1);
+        
+        // not pick
+        solve(index+1, arr, op, ans);    
+        
     }
-
-
-    public List<List<Integer>> subsets(int[] nums) {
-        /// fo final ans
+    public List<List<Integer>> subsets(int arr[]) {
+        int index=0;
+        
         List<List<Integer>> ans=new ArrayList<>();
-
-        // for every subset
-        List<Integer> output = new ArrayList<>();
-
-        solve(nums , output, 0, ans);
-
+        
+        List<Integer> op=new ArrayList<>();
+        
+        
+        // call 
+        solve(index, arr, op, ans);
+        
         return ans;
     }
 }
