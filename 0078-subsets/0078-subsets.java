@@ -2,7 +2,6 @@ class Solution {
 
     private void solve (int [] nums, List<Integer> output, int index, List<List<Integer>> ans){
 
-
         // base 
         if(index >= nums.length){
             ans.add(new ArrayList<>(output));
