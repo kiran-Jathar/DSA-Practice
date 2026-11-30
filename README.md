@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0275-h-index-ii](https://github.com/kiran-Jathar/DSA-Practice/tree/master/0275-h-index-ii) |
 | [0283-move-zeroes](https://github.com/kiran-Jathar/DSA-Practice/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/kiran-Jathar/DSA-Practice/tree/master/0485-max-consecutive-ones) |
+| [0494-target-sum](https://github.com/kiran-Jathar/DSA-Practice/tree/master/0494-target-sum) |
 | [0496-next-greater-element-i](https://github.com/kiran-Jathar/DSA-Practice/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/kiran-Jathar/DSA-Practice/tree/master/0503-next-greater-element-ii) |
 | [0506-relative-ranks](https://github.com/kiran-Jathar/DSA-Practice/tree/master/0506-relative-ranks) |
@@ -309,6 +310,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0494-target-sum](https://github.com/kiran-Jathar/DSA-Practice/tree/master/0494-target-sum) |
 | [0907-sum-of-subarray-minimums](https://github.com/kiran-Jathar/DSA-Practice/tree/master/0907-sum-of-subarray-minimums) |
 ## Queue
 |  |
@@ -332,4 +334,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0039-combination-sum](https://github.com/kiran-Jathar/DSA-Practice/tree/master/0039-combination-sum) |
 | [0078-subsets](https://github.com/kiran-Jathar/DSA-Practice/tree/master/0078-subsets) |
+| [0494-target-sum](https://github.com/kiran-Jathar/DSA-Practice/tree/master/0494-target-sum) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0494-target-sum](https://github.com/kiran-Jathar/DSA-Practice/tree/master/0494-target-sum) |
+## 0-1 Knapsack
+|  |
+| ------- |
+| [0494-target-sum](https://github.com/kiran-Jathar/DSA-Practice/tree/master/0494-target-sum) |
 <!---LeetCode Topics End-->
