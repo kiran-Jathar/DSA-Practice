@@ -11,12 +11,7 @@ class Solution {
         }
 
         //pick
-        
-        // if(sum <= target){
-            int pick =solve(index+1 ,sum + nums[index], nums, target, ds);
-        // }
-        //back
-        
+        int pick =solve(index+1 ,sum + nums[index], nums, target, ds);
 
         // not pick
         int notPick =solve(index +1, sum - nums[index], nums, target, ds);
