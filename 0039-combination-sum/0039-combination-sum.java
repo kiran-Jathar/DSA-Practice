@@ -4,13 +4,13 @@ class Solution {
 
         //base
         if(index == arr.length){
-            if(target == 0){
+            if(target == 0){  // target zero zal pahije bcz target madhun index minus krtoy
                 ans.add(new ArrayList<>(ds));
             }
             return;
         }
 
-        if(arr[index] <= target){
+        if(arr[index] <= target){ // Target peksha index less pahiije
             ds.add(arr[index]);
             
             //pick
