@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/kiran-Jathar/DSA-Practice/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/kiran-Jathar/DSA-Practice/tree/master/0189-rotate-array) |
 | [0215-kth-largest-element-in-an-array](https://github.com/kiran-Jathar/DSA-Practice/tree/master/0215-kth-largest-element-in-an-array) |
+| [0216-combination-sum-iii](https://github.com/kiran-Jathar/DSA-Practice/tree/master/0216-combination-sum-iii) |
 | [0239-sliding-window-maximum](https://github.com/kiran-Jathar/DSA-Practice/tree/master/0239-sliding-window-maximum) |
 | [0268-missing-number](https://github.com/kiran-Jathar/DSA-Practice/tree/master/0268-missing-number) |
 | [0275-h-index-ii](https://github.com/kiran-Jathar/DSA-Practice/tree/master/0275-h-index-ii) |
@@ -334,6 +335,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0039-combination-sum](https://github.com/kiran-Jathar/DSA-Practice/tree/master/0039-combination-sum) |
 | [0078-subsets](https://github.com/kiran-Jathar/DSA-Practice/tree/master/0078-subsets) |
+| [0216-combination-sum-iii](https://github.com/kiran-Jathar/DSA-Practice/tree/master/0216-combination-sum-iii) |
 | [0494-target-sum](https://github.com/kiran-Jathar/DSA-Practice/tree/master/0494-target-sum) |
 ## Knapsack Problem
 |  |
