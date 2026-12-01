@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/kiran-Jathar/DSA-Practice/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/kiran-Jathar/DSA-Practice/tree/master/0035-search-insert-position) |
 | [0039-combination-sum](https://github.com/kiran-Jathar/DSA-Practice/tree/master/0039-combination-sum) |
+| [0040-combination-sum-ii](https://github.com/kiran-Jathar/DSA-Practice/tree/master/0040-combination-sum-ii) |
 | [0054-spiral-matrix](https://github.com/kiran-Jathar/DSA-Practice/tree/master/0054-spiral-matrix) |
 | [0078-subsets](https://github.com/kiran-Jathar/DSA-Practice/tree/master/0078-subsets) |
 | [0088-merge-sorted-array](https://github.com/kiran-Jathar/DSA-Practice/tree/master/0088-merge-sorted-array) |
@@ -334,6 +335,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0039-combination-sum](https://github.com/kiran-Jathar/DSA-Practice/tree/master/0039-combination-sum) |
+| [0040-combination-sum-ii](https://github.com/kiran-Jathar/DSA-Practice/tree/master/0040-combination-sum-ii) |
 | [0078-subsets](https://github.com/kiran-Jathar/DSA-Practice/tree/master/0078-subsets) |
 | [0216-combination-sum-iii](https://github.com/kiran-Jathar/DSA-Practice/tree/master/0216-combination-sum-iii) |
 | [0494-target-sum](https://github.com/kiran-Jathar/DSA-Practice/tree/master/0494-target-sum) |
