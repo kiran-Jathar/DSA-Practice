@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/kiran-Jathar/DSA-Practice/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/kiran-Jathar/DSA-Practice/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1539-kth-missing-positive-number](https://github.com/kiran-Jathar/DSA-Practice/tree/master/1539-kth-missing-positive-number) |
+| [1672-richest-customer-wealth](https://github.com/kiran-Jathar/DSA-Practice/tree/master/1672-richest-customer-wealth) |
 | [1854-maximum-population-year](https://github.com/kiran-Jathar/DSA-Practice/tree/master/1854-maximum-population-year) |
 | [2104-sum-of-subarray-ranges](https://github.com/kiran-Jathar/DSA-Practice/tree/master/2104-sum-of-subarray-ranges) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/kiran-Jathar/DSA-Practice/tree/master/2114-maximum-number-of-words-found-in-sentences) |
@@ -215,6 +216,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/kiran-Jathar/DSA-Practice/tree/master/0054-spiral-matrix) |
+| [1672-richest-customer-wealth](https://github.com/kiran-Jathar/DSA-Practice/tree/master/1672-richest-customer-wealth) |
 ## Stack
 |  |
 | ------- |
