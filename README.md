@@ -34,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0506-relative-ranks](https://github.com/kiran-Jathar/DSA-Practice/tree/master/0506-relative-ranks) |
 | [0523-continuous-subarray-sum](https://github.com/kiran-Jathar/DSA-Practice/tree/master/0523-continuous-subarray-sum) |
 | [0560-subarray-sum-equals-k](https://github.com/kiran-Jathar/DSA-Practice/tree/master/0560-subarray-sum-equals-k) |
+| [0566-reshape-the-matrix](https://github.com/kiran-Jathar/DSA-Practice/tree/master/0566-reshape-the-matrix) |
 | [0643-maximum-average-subarray-i](https://github.com/kiran-Jathar/DSA-Practice/tree/master/0643-maximum-average-subarray-i) |
 | [0704-binary-search](https://github.com/kiran-Jathar/DSA-Practice/tree/master/0704-binary-search) |
 | [0735-asteroid-collision](https://github.com/kiran-Jathar/DSA-Practice/tree/master/0735-asteroid-collision) |
@@ -212,6 +213,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/kiran-Jathar/DSA-Practice/tree/master/0054-spiral-matrix) |
+| [0566-reshape-the-matrix](https://github.com/kiran-Jathar/DSA-Practice/tree/master/0566-reshape-the-matrix) |
 | [0735-asteroid-collision](https://github.com/kiran-Jathar/DSA-Practice/tree/master/0735-asteroid-collision) |
 | [0867-transpose-matrix](https://github.com/kiran-Jathar/DSA-Practice/tree/master/0867-transpose-matrix) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/kiran-Jathar/DSA-Practice/tree/master/2149-rearrange-array-elements-by-sign) |
@@ -219,6 +221,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/kiran-Jathar/DSA-Practice/tree/master/0054-spiral-matrix) |
+| [0566-reshape-the-matrix](https://github.com/kiran-Jathar/DSA-Practice/tree/master/0566-reshape-the-matrix) |
 | [0867-transpose-matrix](https://github.com/kiran-Jathar/DSA-Practice/tree/master/0867-transpose-matrix) |
 | [1572-matrix-diagonal-sum](https://github.com/kiran-Jathar/DSA-Practice/tree/master/1572-matrix-diagonal-sum) |
 | [1672-richest-customer-wealth](https://github.com/kiran-Jathar/DSA-Practice/tree/master/1672-richest-customer-wealth) |
