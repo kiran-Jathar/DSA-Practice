@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/kiran-Jathar/DSA-Practice/tree/master/0268-missing-number) |
 | [0275-h-index-ii](https://github.com/kiran-Jathar/DSA-Practice/tree/master/0275-h-index-ii) |
 | [0283-move-zeroes](https://github.com/kiran-Jathar/DSA-Practice/tree/master/0283-move-zeroes) |
+| [0435-non-overlapping-intervals](https://github.com/kiran-Jathar/DSA-Practice/tree/master/0435-non-overlapping-intervals) |
 | [0463-island-perimeter](https://github.com/kiran-Jathar/DSA-Practice/tree/master/0463-island-perimeter) |
 | [0485-max-consecutive-ones](https://github.com/kiran-Jathar/DSA-Practice/tree/master/0485-max-consecutive-ones) |
 | [0494-target-sum](https://github.com/kiran-Jathar/DSA-Practice/tree/master/0494-target-sum) |
@@ -136,6 +137,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0435-non-overlapping-intervals](https://github.com/kiran-Jathar/DSA-Practice/tree/master/0435-non-overlapping-intervals) |
 | [0680-valid-palindrome-ii](https://github.com/kiran-Jathar/DSA-Practice/tree/master/0680-valid-palindrome-ii) |
 ## Sliding Window
 |  |
@@ -152,6 +154,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/kiran-Jathar/DSA-Practice/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/kiran-Jathar/DSA-Practice/tree/master/0215-kth-largest-element-in-an-array) |
 | [0268-missing-number](https://github.com/kiran-Jathar/DSA-Practice/tree/master/0268-missing-number) |
+| [0435-non-overlapping-intervals](https://github.com/kiran-Jathar/DSA-Practice/tree/master/0435-non-overlapping-intervals) |
 | [0506-relative-ranks](https://github.com/kiran-Jathar/DSA-Practice/tree/master/0506-relative-ranks) |
 | [2784-check-if-array-is-good](https://github.com/kiran-Jathar/DSA-Practice/tree/master/2784-check-if-array-is-good) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/kiran-Jathar/DSA-Practice/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
@@ -325,6 +328,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0435-non-overlapping-intervals](https://github.com/kiran-Jathar/DSA-Practice/tree/master/0435-non-overlapping-intervals) |
 | [0494-target-sum](https://github.com/kiran-Jathar/DSA-Practice/tree/master/0494-target-sum) |
 | [0907-sum-of-subarray-minimums](https://github.com/kiran-Jathar/DSA-Practice/tree/master/0907-sum-of-subarray-minimums) |
 ## Queue
