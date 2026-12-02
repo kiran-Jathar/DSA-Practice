@@ -37,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0643-maximum-average-subarray-i](https://github.com/kiran-Jathar/DSA-Practice/tree/master/0643-maximum-average-subarray-i) |
 | [0704-binary-search](https://github.com/kiran-Jathar/DSA-Practice/tree/master/0704-binary-search) |
 | [0735-asteroid-collision](https://github.com/kiran-Jathar/DSA-Practice/tree/master/0735-asteroid-collision) |
+| [0867-transpose-matrix](https://github.com/kiran-Jathar/DSA-Practice/tree/master/0867-transpose-matrix) |
 | [0875-koko-eating-bananas](https://github.com/kiran-Jathar/DSA-Practice/tree/master/0875-koko-eating-bananas) |
 | [0907-sum-of-subarray-minimums](https://github.com/kiran-Jathar/DSA-Practice/tree/master/0907-sum-of-subarray-minimums) |
 | [0930-binary-subarrays-with-sum](https://github.com/kiran-Jathar/DSA-Practice/tree/master/0930-binary-subarrays-with-sum) |
@@ -212,11 +213,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0054-spiral-matrix](https://github.com/kiran-Jathar/DSA-Practice/tree/master/0054-spiral-matrix) |
 | [0735-asteroid-collision](https://github.com/kiran-Jathar/DSA-Practice/tree/master/0735-asteroid-collision) |
+| [0867-transpose-matrix](https://github.com/kiran-Jathar/DSA-Practice/tree/master/0867-transpose-matrix) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/kiran-Jathar/DSA-Practice/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Matrix
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/kiran-Jathar/DSA-Practice/tree/master/0054-spiral-matrix) |
+| [0867-transpose-matrix](https://github.com/kiran-Jathar/DSA-Practice/tree/master/0867-transpose-matrix) |
 | [1572-matrix-diagonal-sum](https://github.com/kiran-Jathar/DSA-Practice/tree/master/1572-matrix-diagonal-sum) |
 | [1672-richest-customer-wealth](https://github.com/kiran-Jathar/DSA-Practice/tree/master/1672-richest-customer-wealth) |
 ## Stack
