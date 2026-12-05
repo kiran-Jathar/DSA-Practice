@@ -41,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0643-maximum-average-subarray-i](https://github.com/kiran-Jathar/DSA-Practice/tree/master/0643-maximum-average-subarray-i) |
 | [0704-binary-search](https://github.com/kiran-Jathar/DSA-Practice/tree/master/0704-binary-search) |
 | [0735-asteroid-collision](https://github.com/kiran-Jathar/DSA-Practice/tree/master/0735-asteroid-collision) |
+| [0860-lemonade-change](https://github.com/kiran-Jathar/DSA-Practice/tree/master/0860-lemonade-change) |
 | [0867-transpose-matrix](https://github.com/kiran-Jathar/DSA-Practice/tree/master/0867-transpose-matrix) |
 | [0875-koko-eating-bananas](https://github.com/kiran-Jathar/DSA-Practice/tree/master/0875-koko-eating-bananas) |
 | [0907-sum-of-subarray-minimums](https://github.com/kiran-Jathar/DSA-Practice/tree/master/0907-sum-of-subarray-minimums) |
@@ -142,6 +143,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0435-non-overlapping-intervals](https://github.com/kiran-Jathar/DSA-Practice/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/kiran-Jathar/DSA-Practice/tree/master/0455-assign-cookies) |
 | [0680-valid-palindrome-ii](https://github.com/kiran-Jathar/DSA-Practice/tree/master/0680-valid-palindrome-ii) |
+| [0860-lemonade-change](https://github.com/kiran-Jathar/DSA-Practice/tree/master/0860-lemonade-change) |
 ## Sliding Window
 |  |
 | ------- |
