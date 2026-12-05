@@ -1,21 +1,23 @@
 class Solution {
     public int findContentChildren(int[] g, int[] s) {
-        int child = g.length;
-        int cookie = s.length;
         Arrays.sort(g);
         Arrays.sort(s);
+
+       int low=0;
+       int high=0;
+       int count=0;
        
-        int count=0;
-        int i=0;
-        int j=0;
-        
-        while(i<child && j<cookie){
-            if(s[j]>=g[i]){
-                count++;
-                i++;
-            }
-            j++;
+       while(low<=g.length-1 && high<=s.length-1){
+        if(s.length<1){
+            return 0;
         }
-        return count;
+
+        if(g[low]<=s[high]){
+            count++;
+            low++;
+        }
+        high++;
+       } 
+       return count;
     }
 }
