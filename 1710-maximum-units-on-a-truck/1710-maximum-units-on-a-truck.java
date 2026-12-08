@@ -14,7 +14,8 @@ class Solution {
                 truckSize -= boxTypes[i][0];
 
             }
-            else {
+            else { 
+                // other box madhle remaining ghetali (Jevdhe kami padat hote tevdhe)
                 ans+= truckSize * boxTypes[i][1];
                 truckSize=0;
                 return ans;
