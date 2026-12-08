@@ -52,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1539-kth-missing-positive-number](https://github.com/kiran-Jathar/DSA-Practice/tree/master/1539-kth-missing-positive-number) |
 | [1572-matrix-diagonal-sum](https://github.com/kiran-Jathar/DSA-Practice/tree/master/1572-matrix-diagonal-sum) |
 | [1672-richest-customer-wealth](https://github.com/kiran-Jathar/DSA-Practice/tree/master/1672-richest-customer-wealth) |
+| [1710-maximum-units-on-a-truck](https://github.com/kiran-Jathar/DSA-Practice/tree/master/1710-maximum-units-on-a-truck) |
 | [1854-maximum-population-year](https://github.com/kiran-Jathar/DSA-Practice/tree/master/1854-maximum-population-year) |
 | [2104-sum-of-subarray-ranges](https://github.com/kiran-Jathar/DSA-Practice/tree/master/2104-sum-of-subarray-ranges) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/kiran-Jathar/DSA-Practice/tree/master/2114-maximum-number-of-words-found-in-sentences) |
@@ -144,6 +145,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0455-assign-cookies](https://github.com/kiran-Jathar/DSA-Practice/tree/master/0455-assign-cookies) |
 | [0680-valid-palindrome-ii](https://github.com/kiran-Jathar/DSA-Practice/tree/master/0680-valid-palindrome-ii) |
 | [0860-lemonade-change](https://github.com/kiran-Jathar/DSA-Practice/tree/master/0860-lemonade-change) |
+| [1710-maximum-units-on-a-truck](https://github.com/kiran-Jathar/DSA-Practice/tree/master/1710-maximum-units-on-a-truck) |
 ## Sliding Window
 |  |
 | ------- |
@@ -162,6 +164,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0435-non-overlapping-intervals](https://github.com/kiran-Jathar/DSA-Practice/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/kiran-Jathar/DSA-Practice/tree/master/0455-assign-cookies) |
 | [0506-relative-ranks](https://github.com/kiran-Jathar/DSA-Practice/tree/master/0506-relative-ranks) |
+| [1710-maximum-units-on-a-truck](https://github.com/kiran-Jathar/DSA-Practice/tree/master/1710-maximum-units-on-a-truck) |
 | [2784-check-if-array-is-good](https://github.com/kiran-Jathar/DSA-Practice/tree/master/2784-check-if-array-is-good) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/kiran-Jathar/DSA-Practice/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 ## Interactive
