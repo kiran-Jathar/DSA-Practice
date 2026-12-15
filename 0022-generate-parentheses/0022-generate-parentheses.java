@@ -50,7 +50,7 @@ class Solution {
 
         // Pick ')'
         str.append(')');
-        solve(n, str, list);
+        solve(n, str, list);  // add kel ahe string madhe
 
         // Backtrack
         str.deleteCharAt(str.length() - 1);
