@@ -25,11 +25,7 @@ class Solution {
     }
 
     // Recursion + Backtracking
-    public static void solve(
-        int n,
-        StringBuilder str,
-        List<String> list
-    ) {
+    public static void solve(int n, StringBuilder str, List<String> list ) {
 
         // Base condition
         if (str.length() == 2 * n) {
