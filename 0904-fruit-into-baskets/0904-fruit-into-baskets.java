@@ -1,48 +1,25 @@
 class Solution {
     public int totalFruit(int[] fruits) {
 
-        int one = fruits[0];
-        int two = fruits[0];
-
-        int countOne = 1;
-        int countTwo = 0;
+        HashMap<Integer, Integer> map = new HashMap<>();
 
         int low = 0;
-        int ans = 1;
+        int ans = 0;
 
-        for (int high = 1; high < fruits.length; high++) {
+        for (int high = 0; high < fruits.length; high++) {
 
-            if (fruits[high] == one) {
-                countOne++;
-            }
-            else if (fruits[high] == two) {
-                countTwo++;
-            }
-            else {
+            map.put(fruits[high],
+                map.getOrDefault(fruits[high], 0) + 1);
 
-                // Shrink until one fruit type count becomes 0
-                while (countOne > 0 && countTwo > 0) {
+            if (map.size() > 2) {
 
-                    if (fruits[low] == one)
-                        countOne--;
-                    else
-                        countTwo--;
+                map.put(fruits[low], map.get(fruits[low]) - 1);
 
-                    low++;
+                if (map.get(fruits[low]) == 0) {
+                    map.remove(fruits[low]);
                 }
 
-                // Replace the fruit type whose count became 0
-                if (countOne == 0) {
-                    one = two;
-                    countOne = countTwo;
-
-                    two = fruits[high];
-                    countTwo = 1;
-                }
-                else {
-                    two = fruits[high];
-                    countTwo = 1;
-                }
+                low++;
             }
 
             ans = Math.max(ans, high - low + 1);
