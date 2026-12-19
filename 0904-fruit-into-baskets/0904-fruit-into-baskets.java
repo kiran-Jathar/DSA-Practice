@@ -1,30 +1,48 @@
 class Solution {
     public int totalFruit(int[] fruits) {
 
-        HashMap<Integer, Integer> map = new HashMap<>();
+        //  ashi substring it contain only two two type of number e.g.[1,2,1,2,1,1]
 
-        int low = 0;
-        int ans = 0;
+        // Approach
+        // Brute
+        // sagle substring kadhayche and check count
+        
+        // optimal
+        // use sliding window
+        // for count => Map
 
-        for (int high = 0; high < fruits.length; high++) {
+        /*
+        if jar map size > 2 zali => then remove char from first  jo paryent map chi size <=2 hot nahi
 
-            map.put(fruits[high],
-                map.getOrDefault(fruits[high], 0) + 1);
+        use two pointer low and high 
 
-            if (map.size() > 2) {
+        */
 
-                map.put(fruits[low], map.get(fruits[low]) - 1);
 
-                if (map.get(fruits[low]) == 0) {
+        HashMap<Integer,Integer> map = new HashMap<>();
+
+        int n = fruits.length;
+        int low =0;
+        int ans=0;
+
+        for(int high=0; high<n; high++){
+            
+            // expand window
+            map.put(fruits[high],map.getOrDefault(fruits[high], 0)+1);
+
+            // shrink window
+            while(map.size()>2){
+                
+                map.put(fruits[low] , map.get(fruits[low])-1 );
+
+                if(map.get(fruits[low])==0){
                     map.remove(fruits[low]);
                 }
-
                 low++;
             }
 
-            ans = Math.max(ans, high - low + 1);
-        }
-
+            ans=Math.max(ans,(high-low)+1);
+        }   
         return ans;
     }
 }
