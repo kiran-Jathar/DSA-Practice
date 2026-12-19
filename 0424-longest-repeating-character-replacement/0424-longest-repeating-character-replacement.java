@@ -16,7 +16,7 @@ class Solution {
 
             max=Math.max(max, map.get(ch));
             
-            while((high-low+1) - max > k){
+            if((high-low+1) - max > k){
 
                 char left=s.charAt(low);
                 map.put(left,map.get(left)-1);
