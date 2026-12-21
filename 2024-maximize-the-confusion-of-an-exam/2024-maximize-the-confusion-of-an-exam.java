@@ -10,6 +10,7 @@ class Solution {
         for (int high = 0; high < n; high++) {
 
             char rightChar = answerKey.charAt(high);
+
             map.put(rightChar, map.getOrDefault(rightChar, 0) + 1);
 
             maxFreq = Math.max(maxFreq, map.get(rightChar));
@@ -24,9 +25,7 @@ class Solution {
             }
 
 
-            // if(((high-low+1)-maxFreq) == k){
                 ans = Math.max(ans, high - low + 1);
-            // }
 
             System.out.print(ans);
         }
