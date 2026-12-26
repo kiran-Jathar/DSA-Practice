@@ -143,6 +143,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0344-reverse-string](https://github.com/kiran-Jathar/DSA-Practice/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/kiran-Jathar/DSA-Practice/tree/master/0345-reverse-vowels-of-a-string) |
 | [0455-assign-cookies](https://github.com/kiran-Jathar/DSA-Practice/tree/master/0455-assign-cookies) |
+| [0647-palindromic-substrings](https://github.com/kiran-Jathar/DSA-Practice/tree/master/0647-palindromic-substrings) |
 | [0680-valid-palindrome-ii](https://github.com/kiran-Jathar/DSA-Practice/tree/master/0680-valid-palindrome-ii) |
 | [0876-middle-of-the-linked-list](https://github.com/kiran-Jathar/DSA-Practice/tree/master/0876-middle-of-the-linked-list) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/kiran-Jathar/DSA-Practice/tree/master/2149-rearrange-array-elements-by-sign) |
@@ -160,6 +161,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0345-reverse-vowels-of-a-string](https://github.com/kiran-Jathar/DSA-Practice/tree/master/0345-reverse-vowels-of-a-string) |
 | [0387-first-unique-character-in-a-string](https://github.com/kiran-Jathar/DSA-Practice/tree/master/0387-first-unique-character-in-a-string) |
 | [0424-longest-repeating-character-replacement](https://github.com/kiran-Jathar/DSA-Practice/tree/master/0424-longest-repeating-character-replacement) |
+| [0647-palindromic-substrings](https://github.com/kiran-Jathar/DSA-Practice/tree/master/0647-palindromic-substrings) |
 | [0680-valid-palindrome-ii](https://github.com/kiran-Jathar/DSA-Practice/tree/master/0680-valid-palindrome-ii) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/kiran-Jathar/DSA-Practice/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [2024-maximize-the-confusion-of-an-exam](https://github.com/kiran-Jathar/DSA-Practice/tree/master/2024-maximize-the-confusion-of-an-exam) |
@@ -377,6 +379,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](https://github.com/kiran-Jathar/DSA-Practice/tree/master/0022-generate-parentheses) |
 | [0435-non-overlapping-intervals](https://github.com/kiran-Jathar/DSA-Practice/tree/master/0435-non-overlapping-intervals) |
 | [0494-target-sum](https://github.com/kiran-Jathar/DSA-Practice/tree/master/0494-target-sum) |
+| [0647-palindromic-substrings](https://github.com/kiran-Jathar/DSA-Practice/tree/master/0647-palindromic-substrings) |
 | [0907-sum-of-subarray-minimums](https://github.com/kiran-Jathar/DSA-Practice/tree/master/0907-sum-of-subarray-minimums) |
 ## Queue
 |  |
