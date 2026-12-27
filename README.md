@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/kiran-Jathar/DSA-Practice/tree/master/0035-search-insert-position) |
 | [0039-combination-sum](https://github.com/kiran-Jathar/DSA-Practice/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/kiran-Jathar/DSA-Practice/tree/master/0040-combination-sum-ii) |
+| [0053-maximum-subarray](https://github.com/kiran-Jathar/DSA-Practice/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/kiran-Jathar/DSA-Practice/tree/master/0054-spiral-matrix) |
 | [0078-subsets](https://github.com/kiran-Jathar/DSA-Practice/tree/master/0078-subsets) |
 | [0088-merge-sorted-array](https://github.com/kiran-Jathar/DSA-Practice/tree/master/0088-merge-sorted-array) |
@@ -254,6 +255,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Divide and Conquer
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/kiran-Jathar/DSA-Practice/tree/master/0053-maximum-subarray) |
 | [0169-majority-element](https://github.com/kiran-Jathar/DSA-Practice/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/kiran-Jathar/DSA-Practice/tree/master/0215-kth-largest-element-in-an-array) |
 ## Boyer–Moore Majority Vote Algorithm
@@ -380,6 +382,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/kiran-Jathar/DSA-Practice/tree/master/0005-longest-palindromic-substring) |
 | [0022-generate-parentheses](https://github.com/kiran-Jathar/DSA-Practice/tree/master/0022-generate-parentheses) |
+| [0053-maximum-subarray](https://github.com/kiran-Jathar/DSA-Practice/tree/master/0053-maximum-subarray) |
 | [0435-non-overlapping-intervals](https://github.com/kiran-Jathar/DSA-Practice/tree/master/0435-non-overlapping-intervals) |
 | [0494-target-sum](https://github.com/kiran-Jathar/DSA-Practice/tree/master/0494-target-sum) |
 | [0647-palindromic-substrings](https://github.com/kiran-Jathar/DSA-Practice/tree/master/0647-palindromic-substrings) |
