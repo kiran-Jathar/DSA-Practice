@@ -167,6 +167,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2024-maximize-the-confusion-of-an-exam](https://github.com/kiran-Jathar/DSA-Practice/tree/master/2024-maximize-the-confusion-of-an-exam) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/kiran-Jathar/DSA-Practice/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2351-first-letter-to-appear-twice](https://github.com/kiran-Jathar/DSA-Practice/tree/master/2351-first-letter-to-appear-twice) |
+| [3894-traffic-signal-color](https://github.com/kiran-Jathar/DSA-Practice/tree/master/3894-traffic-signal-color) |
 ## Greedy
 |  |
 | ------- |
@@ -238,6 +239,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/kiran-Jathar/DSA-Practice/tree/master/0268-missing-number) |
 | [0523-continuous-subarray-sum](https://github.com/kiran-Jathar/DSA-Practice/tree/master/0523-continuous-subarray-sum) |
 | [1922-count-good-numbers](https://github.com/kiran-Jathar/DSA-Practice/tree/master/1922-count-good-numbers) |
+| [3894-traffic-signal-color](https://github.com/kiran-Jathar/DSA-Practice/tree/master/3894-traffic-signal-color) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -266,6 +268,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0735-asteroid-collision](https://github.com/kiran-Jathar/DSA-Practice/tree/master/0735-asteroid-collision) |
 | [0867-transpose-matrix](https://github.com/kiran-Jathar/DSA-Practice/tree/master/0867-transpose-matrix) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/kiran-Jathar/DSA-Practice/tree/master/2149-rearrange-array-elements-by-sign) |
+| [3894-traffic-signal-color](https://github.com/kiran-Jathar/DSA-Practice/tree/master/3894-traffic-signal-color) |
 ## Matrix
 |  |
 | ------- |
